@@ -89,17 +89,17 @@ footer {
 
  .ingredientes table tr:nth-child(odd) {
     background-color: #fafafa
- }
+}
 
  .ingredientes table tr:last-child {
     border-bottom: none;
- }
+}
 
  .Receta h1 {
     color: #f5A623;
     text-align: center;
- }
+}
 
  .Receta h2 {
     color: #f5A623;
- }
+}
