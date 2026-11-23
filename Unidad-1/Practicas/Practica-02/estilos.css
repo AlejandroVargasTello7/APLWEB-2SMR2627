@@ -1,8 +1,14 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
     display: flex;
     flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
 }
 
 main {
@@ -23,7 +29,8 @@ header {
 }
 
 .cabecera-imagen img {
-    size: 100px 100px;
+    width: 100px;
+    height: 100px;
     margin-right: 15px;
 }
 
@@ -31,11 +38,17 @@ nav {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    margin: 30px;
+    margin: 15px 0 5px 0;
 }
 
 nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
     list-style-type: none;
+    padding: 0;
+    margin: 0;
 }
 
 a {
@@ -48,23 +61,31 @@ footer {
     color: white;
     text-align: center;
     font-size: 0.9rem;
+    padding: 10px;
 }
 
 main h1 {
     text-align: center;
 }
 
-.Contenedor-principal {
+.contenedor-principal {
+    margin: 20px;
+}
+
+.contenedor-tarjetas-productos {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    margin: 20px;
+    gap: 20px;
     padding: 10px;
 }
 
 .tarjeta {
+    display: flex;
+    flex-direction: column;
     border: 2px solid #CCC;
+    transition: 0.3s;
     border-radius: 10px;
     padding: 20px;
     max-width: 300px;
@@ -72,13 +93,15 @@ main h1 {
     align-items: center;
     background-color: #F9F9F9;
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
-    img {
-        max-width: 75%;
-        border-radius: 10px;
-    }
-    h2 {
-        color: #333;
-    }
+}
+
+.tarjeta img {
+    max-width: 75%; 
+    border-radius: 10px;
+}
+
+.tarjeta h2{
+    color: #333;
 }
 
 .descripcionproducto {
@@ -88,4 +111,9 @@ main h1 {
 .precio {
     font-size: 1.25rem;
     color: #E74C3C;
+}
+
+.tarjeta:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
