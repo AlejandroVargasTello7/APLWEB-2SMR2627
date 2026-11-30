@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Incidencia de clase</title>
+        <meta name="author" content="Alejandro Vargas Tello">
+        <link rel="stylesheet" href="estilos.css">
+    </head>
+    <body>
+        <header>
+            <img src="imagenes/IAT-LOGOTIPO.jpg" alt="imagen-alan-turing">
+        </header>
+
+        <main>
+            <form action="/procesarincidencia.php" method="post">
+                <fieldset>
+                    <legend>Nueva incidencia</legend>
+                    <div class="elemento-formulario">
+                        <label for="profesor">Profesor*:</label>
+                        <input type="text" id="profesor" name="profesor" placeholder="Escribe tu nombre aquí." required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label for="correo">Correo electrónico*:</label>
+                        <input type="text" id="correo" name="correo" placeholder="Escribe tu correo aquí." required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label for="departamento">Depatamento*:</label>
+                        <select id="departamento" name="departamento" required>
+                            <option value="informatica">Informática</option>
+                            <option value="recursos">RRHH</option>
+                            <option value="admin">Administración</option>
+                        </select>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label for="aula">Aula*:</label>
+                        <input type="text" id="aula" name="aula" placeholder="Indica aquí el aula de la incidencia." required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label for="fecha">Día de la incidencia*:</label>
+                        <input type="week" name="fecha" id="fecha" required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label for="hora">Hora de la incidencia*:</label>
+                        <input type="time" id="hora" name="hora" required>
+                    </div>
+                    <div class="elemento-formulario">
+                        <label for="descripcion">Descripción de la incidencia*:</label>
+                        <input type="text" name="descripcion" id="descripcion" required>
+                    </div>
+                    <div class="botones">
+                    <input type="submit" value="Enviar incidencia">
+                    <input type="reset" value="Borrar formulario">
+                    </div>
+                </fieldset>
+            </form>
+        </main>
+
+        <footer>
+            <h3>Síguenos</h3>
+            <div class="footer-img">
+                <a href="https://www.facebook.com/cpifpalanturing/">
+                    <img src="/imagenes/icons8-facebook-48.png" alt="facebook">
+                </a>
+                <a href="https://x.com/cpifpalanturing?lang=es">
+                    <img src="/imagenes/icons8-twitter-48.png" alt="twitter">
+                </a>
+                <a href="https://www.instagram.com/cpifpalanturing/">
+                    <img src="/imagenes/icons8-instagram-48.png" alt="instagram">
+                </a>
+                <a href="https://www.youtube.com/@cpifpalanturing">
+                    <img src="/imagenes/icons8-youtube-48.png" alt="youtube">
+                </a>
+                <a href="https://fpalanturing.es/">
+                    <img src="/imagenes/icons8-website-48.png" alt="www">
+                </a>
+            </div>
+        </footer>
+    </body>
+</html>
